@@ -53,7 +53,7 @@ cd build
 cmake ..
 cmake --build .
 ```
-3. **Créer le dossier build et compiler avec CMake**
+3. **Lancer le jeu**
 ```
 ./bin/TicTacToe
 ```
