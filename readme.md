@@ -18,17 +18,17 @@ L'IA peut jouer aléatoirement et bloque les coups gagnants de l'adversaire.
 
 ## Structure du projet
 
-├── src/ # Fichiers sources (.cpp)
-│ ├── main.cpp
-│ ├── Game.cpp
-│ └── Player.cpp
-├── include/ # Fichiers headers (.hpp)
-│ ├── Game.hpp
-│ └── Player.hpp
-├── build/ # Dossier de compilation (exclu du dépôt via .gitignore)
-├── bin/ # Binaire compilé (généré après compilation)
-├── CMakeLists.txt
-└── .gitignore
+- ├── src/ # Fichiers sources (.cpp)
+- │ ├── main.cpp
+- │ ├── Game.cpp
+- │ └── Player.cpp
+- ├── include/ # Fichiers headers (.hpp)
+- │ ├── Game.hpp
+- │ └── Player.hpp
+- ├── build/ # Dossier de compilation (exclu du dépôt via .gitignore)
+- ├── bin/ # Binaire compilé (généré après compilation)
+- ├── CMakeLists.txt
+- └── .gitignore
 
 ## Installation et utilisation
 
