@@ -82,6 +82,5 @@ cd ..
 
 - Problème : permettre uniquement des symboles valides et empêcher les doublons.
 - Solution : boucle de vérification dans create_player avec messages d’erreur clairs.
-
 - Problème : gestion des entrées non numériques pour le choix de case.
 - Solution : std::cin.fail() et std::cin.clear() avec std::cin.ignore() pour éviter les crashs.
