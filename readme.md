@@ -55,7 +55,7 @@ cmake --build .
 ```
 3. **Lancer le jeu**
 ```
-cd TicTacToe
+cd ..
 ./bin/TicTacToe
 ```
 ## Comment jouer 
