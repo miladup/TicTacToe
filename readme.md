@@ -28,8 +28,8 @@ L'IA peut jouer aléatoirement et bloque les coups gagnants de l'adversaire.
 ├── build/ # Dossier de compilation (exclu du dépôt via .gitignore)
 ├── bin/ # Binaire compilé (généré après compilation)
 ├── CMakeLists.txt
-└── .gitignore ```
-
+└── .gitignore 
+```
 ## Installation et utilisation
 
 ### Prérequis
@@ -42,21 +42,21 @@ L'IA peut jouer aléatoirement et bloque les coups gagnants de l'adversaire.
 ### Étapes (terminal)
 
 1. **Cloner le projet depuis GitHub**
-
+```
 git clone https://github.com/miladup/TicTacToe.git
 cd TicTacToe
-
+```
 2. **Créer le dossier build et compiler avec CMake**
-
+```
 mkdir build
 cd build
 cmake ..
 cmake --build .
-
+```
 3. **Créer le dossier build et compiler avec CMake**
-
+```
 ./bin/TicTacToe
-
+```
 ## Comment jouer 
 
 - Le plateau affiche les cases numérotées de 1 à 9.
@@ -80,7 +80,7 @@ cmake --build .
 ## Bilan et problèmes rencontrés
 
 - Problème : permettre uniquement des symboles valides et empêcher les doublons.
-  Solution : boucle de vérification dans create_player avec messages d’erreur clairs.
+- Solution : boucle de vérification dans create_player avec messages d’erreur clairs.
 
 - Problème : gestion des entrées non numériques pour le choix de case.
-  Solution : std::cin.fail() et std::cin.clear() avec std::cin.ignore() pour éviter les crashs.
+- Solution : std::cin.fail() et std::cin.clear() avec std::cin.ignore() pour éviter les crashs.
